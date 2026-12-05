@@ -1,0 +1,19 @@
+# Catching Strays
+desktop.ini
+
+# Signing keys
+*.jks
+*.keystore
+
+# APK binaries
+*.apk
+
+# Decoded source & build workspaces
+google-play-music-*/
+work_patched/
+dist/
+stage1_out/
+
+# Generated audit & logcat dumps
+dumps/
+*.tmp
